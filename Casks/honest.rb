@@ -1,6 +1,6 @@
 cask "honest" do
-  version "1.6.1"
-  sha256 "0c405691320a73140fafc8d71f4021b7520f9b11dfc87c23bc487d71edbb64f8"
+  version "1.6.2"
+  sha256 "7d1a8b634db59428112cfade4d075aa2cdf671eff4d5274521b00d2ade93046e"
 
   url "https://github.com/dhairyajangir/honest-releases/releases/download/v#{version}/honest-#{version}-arm64.dmg"
   name "HONEST"
