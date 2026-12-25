@@ -1,10 +1,10 @@
 cask "honest" do
-  version "1.5.6"
-  sha256 "f9b4defedc03c95ef4bdcf1656830e56a38190cdbfcd9cf4e24dcdba59d1b4ff"
+  version "1.6.0"
+  sha256 "769126b34e0723f4cce92db884753b8326787c25fa1a0dcd1fe9f78d6f198870"
 
-  url "https://github.com/dhairyajangir/honest/releases/download/v#{version}/honest-#{version}-arm64.dmg"
+  url "https://github.com/dhairyajangir/honest-releases/releases/download/v#{version}/honest-#{version}-arm64.dmg"
   name "HONEST"
-  desc "Minimal stealth AI assistant for macOS"
+  desc "Open-source AI meeting copilot and teleprompter for macOS"
   homepage "https://beinghonest.here/"
 
   depends_on arch: :arm64
