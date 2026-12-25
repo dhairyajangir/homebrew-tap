@@ -4,7 +4,7 @@
 
 # Homebrew Tap for HONEST
 
-Install [HONEST](https://beinghonest.here/) (`v1.6.0` · Free & Open Source MIT · Signed & Apple-Notarized) on macOS (Apple Silicon):
+Install [HONEST](https://beinghonest.here/) (`v1.6.1` · Free & Open Source MIT · Signed & Apple-Notarized) on macOS (Apple Silicon):
 
 ```bash
 brew install --cask dhairyajangir/tap/honest
